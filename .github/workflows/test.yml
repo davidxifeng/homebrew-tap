@@ -1,0 +1,11 @@
+name: Test tap
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - run: brew install davidxifeng/tap/zig-cache
+      - run: brew test davidxifeng/tap/zig-cache
