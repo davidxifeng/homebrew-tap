@@ -1,5 +1,21 @@
 # David Feng's Homebrew tap
 
+## nz
+
+[nz](https://github.com/davidxifeng/mini-nsh-zig) builds native macOS apps from TSX with optional Zig extensions. The formula installs a prebuilt Apple Silicon CLI targeting macOS 14 or later. Check `type -a nz` before installation if you also use IBM Netezza.
+
+```sh
+brew install davidxifeng/tap/nz
+nz --version
+brew test davidxifeng/tap/nz
+nz init Demo
+nz run Demo --headless --press Tap --expect-text 1
+```
+
+Use `nz dev Demo` to open a window with hot reload. For updates, run `brew update` and `brew upgrade davidxifeng/tap/nz`. Remove it with `brew uninstall nz`.
+
+Generate `Formula/nz.rb` and the GitHub release archive together using [the release instructions](https://github.com/davidxifeng/mini-nsh-zig/blob/main/docs/CLI.md#preparing-a-homebrew-release).
+
 ## zig-cache
 
 [zig-cache](https://github.com/davidxifeng/zig-build-cache) manages disk space for Zig's local build caches. The formula installs a universal executable for Apple Silicon and Intel on macOS 14 or later. Homebrew also installs Zig.
@@ -23,10 +39,9 @@ If the reported version stays the same, check `type -a zig-cache` for an older b
 
 ```sh
 brew uninstall zig-cache
-brew untap davidxifeng/tap
 ```
 
-Uninstalling leaves your build caches intact.
+Uninstalling leaves your build caches intact. Run `brew untap davidxifeng/tap` only after removing all packages from this tap.
 
 ### Updating the formula
 

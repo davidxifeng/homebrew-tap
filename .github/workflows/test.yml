@@ -9,3 +9,5 @@ jobs:
     steps:
       - run: brew install davidxifeng/tap/zig-cache
       - run: brew test davidxifeng/tap/zig-cache
+      - run: brew install davidxifeng/tap/nz
+      - run: brew test davidxifeng/tap/nz
