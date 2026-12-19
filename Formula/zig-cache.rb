@@ -1,9 +1,9 @@
 class ZigCache < Formula
   desc "Manage local Zig build caches under a shared disk budget"
   homepage "https://github.com/davidxifeng/zig-build-cache"
-  url "https://github.com/davidxifeng/zig-build-cache/releases/download/v0.22.0/zig-cache-0.22.0-universal-macos.tar.gz"
-  version "0.22.0"
-  sha256 "b2ba5f630769d526b0f756ca5ef47500d79329b4139fbfef7c26708928fb7cef"
+  url "https://github.com/davidxifeng/zig-build-cache/releases/download/v0.23.0/zig-cache-0.23.0-universal-macos.tar.gz"
+  version "0.23.0"
+  sha256 "35b70768a79ae89ce86bd26605628c20a5f840871fb7e4e9c5bbffe327ab327a"
   license "MIT"
 
   depends_on macos: :sonoma
